@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* We define a custom animation for the data flow bridge */
+@keyframes dash {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
