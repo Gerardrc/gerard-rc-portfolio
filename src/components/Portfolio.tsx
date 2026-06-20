@@ -461,7 +461,7 @@ winners = random.sample(unique, <span className="text-[#00F2FE]">50</span>)
 
               {/* Right Form */}
               <div className="w-full lg:w-7/12">
-                <form action="https://formsubmit.co/gerodriguez26@gmail.com" method="POST" className="flex flex-col gap-6">
+                <form action="https://formsubmit.co/7390164b3aea0c8af1b9995d7482eddb" method="POST" className="flex flex-col gap-6">
                   {/* Security & Config hidden inputs for FormSubmit */}
                   <input type="hidden" name="_subject" value="New Portfolio Consultation Request!" />
                   <input type="hidden" name="_template" value="box" />
